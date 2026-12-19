@@ -2,7 +2,9 @@
 
 The order below is the order that worked in practice. Each step earns
 the next step. Skipping ahead builds structure for work you have not
-observed yet, and unobserved structure rots first.
+observed yet, and unobserved structure rots first. Before week one,
+find your kind of work in [use-cases.md](use-cases.md); the use case
+names your starting topics, rules, gates, and companion installs.
 
 ## Two ways in: by hand, or agent-led
 
@@ -65,6 +67,10 @@ compresses week one into one approved pass.
 
 ## Ongoing disciplines
 
+- [ ] Sort the inbox and sweep the root on a weekly cadence:
+      inventory, propose destinations, stop for approval, move
+      exactly the approved items, verify pointers after the pass.
+      See [cleanup-and-sorting.md](cleanup-and-sorting.md).
 - [ ] Every new folder gets its index line in the same pass.
 - [ ] Every convention enters the contract with a date and the lesson
       that earned the convention.

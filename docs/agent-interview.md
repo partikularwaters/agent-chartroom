@@ -33,7 +33,11 @@ instruction to your agent:
 > you suggest, and where existing substance will move. Include the
 > companion projects, Galleon and Mailbox Runners, in the proposal:
 > the exact pin you will install for each, where each pin gets
-> recorded, and the weekly improvement check you propose to run.
+> recorded, and the weekly improvement check you propose to run. If
+> my work is development, include the ASE catalog fetched through
+> the Galleon catalog as a default, pinned the same way. If my work
+> is not development, do not propose the ASE catalog; fetch the
+> catalog only if I ask for the catalog.
 > Stop and wait for my approval before writing anything.
 >
 > After I approve, scaffold from the templates, migrate existing
@@ -43,28 +47,37 @@ instruction to your agent:
 
 ## What the interview covers
 
-Six areas, and only the areas your existing files leave blank:
+Seven areas, and only the areas your existing files leave blank:
 
-1. **Identity.** Your name, what the agent calls you, your timezone,
+1. **Use case.** What kind of work fills the workspace: teaching or
+   academic work, office work, creative work, running a business, or
+   development. The use case names the starting topics, the likely
+   always-on rules, the gates that matter most, and which companion
+   installs fit, including whether the ASE catalog is a default
+   (developers) or fetchable only on request (everyone else). The
+   starting shapes are in [use-cases.md](use-cases.md). Mixed work
+   picks the closest section and corrects the section from observed
+   work.
+2. **Identity.** Your name, what the agent calls you, your timezone,
    and the few facts the agent needs in every session. These answers
    fill USER.md and the always-on essentials in MEMORY.md.
-2. **Work areas.** The threads of work that recur. Recurring threads
+3. **Work areas.** The threads of work that recur. Recurring threads
    become candidate topics. One-off work stays in daily logs until
    the work recurs and earns a topic folder.
-3. **Always-on rules.** Rules that apply to every task, stated
+4. **Always-on rules.** Rules that apply to every task, stated
    exactly: writing rules, screening rules, reporting rules. Rules
    that apply to one area belong in that area's topic file, not in
    the router.
-4. **Gates and approvals.** Which decisions stay yours: sending,
+5. **Gates and approvals.** Which decisions stay yours: sending,
    publishing, committing, deleting, spending. The agent records
    each gate in the global contract, so the gate survives context
    compaction. See [gates.md](gates.md).
-5. **Existing files to migrate.** What already exists: a thick
+6. **Existing files to migrate.** What already exists: a thick
    memory file, scattered notes, project folders. The agent
    inventories the existing files before proposing, and the
    inventory is evidence for your review, never approval to move or
    delete.
-6. **Naming preferences.** Plain names from the templates, or your
+7. **Naming preferences.** Plain names from the templates, or your
    own names for the pieces. Names are yours to choose; the
    separations are the process. The author's own naming, as one
    worked example, is in [authors-practice.md](authors-practice.md).
@@ -91,7 +104,11 @@ file to create, every topic suggested, and every existing file whose
 substance will move, with the destination named. The proposal also
 names the companion project installs: Galleon and Mailbox Runners,
 each at an exact recorded pin, plus the weekly improvement check
-the agent proposes to run against both repositories. Installing
+the agent proposes to run against both repositories. For developers,
+the proposal also names the ASE catalog fetched through the Galleon
+catalog, pinned and covered by the same weekly check. For
+non-developers, the proposal omits the ASE catalog; the catalog is
+fetched only when the human asks for the catalog. Installing
 either project, recording a pin, and scheduling the weekly check
 all sit inside this approval; none of the three happens on the
 agent's own initiative. You approve, amend, or decline. Approval
@@ -130,10 +147,12 @@ discussion never implies acceptance, and the human decides. See
 - Invent your context where the interview left a blank. A blank
   stays blank, or carries a flagged default.
 - Move or delete existing files beyond the approved proposal.
-- Install Galleon or Mailbox Runners at an unrecorded version, or
-  upgrade either project without a proposal and approval. Pins are
-  recorded; upgrades are deliberate. See
+- Install Galleon, Mailbox Runners, or the ASE catalog at an
+  unrecorded version, or upgrade any of the three without a proposal
+  and approval. Pins are recorded; upgrades are deliberate. See
   [skills-and-runners.md](skills-and-runners.md).
+- Push the ASE catalog on a non-developer. The catalog is a default
+  for developers and fetchable on request for everyone else.
 - Copy facts into indexes to make the indexes feel complete.
   Indexes point; owning files hold substance.
 - Treat the interview as acceptance of anything beyond the

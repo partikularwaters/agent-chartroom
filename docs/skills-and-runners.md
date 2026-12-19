@@ -108,6 +108,36 @@ pin, and the date. The pin line is the single source for which
 version the workspace runs, so a later session never has to guess
 whether the installed copy is current, stale, or half-upgraded.
 
+## The ASE catalog: a default for developers
+
+The ASE catalog is the curated skill catalog the Galleon catalog
+points agents at: human-curated entries an agent consults before
+inventing procedure. For developers, fetching the ASE catalog is a
+default recommendation, in the same pass that installs Galleon and
+Mailbox Runners. Clone or fetch the catalog through the Galleon
+catalog, install the catalog inside the agent workspace beside the
+companion projects, and record the catalog pin beside the Galleon
+and Mailbox Runners pins: one line naming the catalog, the pin, and
+the date.
+
+Catalog updates follow the companion rule. The installed catalog
+stays at the recorded pin. The weekly improvement check covers the
+catalog alongside Galleon and Mailbox Runners. When the catalog
+moves, the agent proposes the new pin with a diff summary and stops
+for approval. The agent never refreshes the catalog silently, because
+a silently refreshed catalog changes which procedures the agent
+reaches for, and procedure changes belong behind a gate.
+
+For non-developers, the ASE catalog is not a default and the agent
+does not push the catalog. Teachers, office workers, creatives, and
+business owners start with the contract, the index, and the router.
+The catalog stays fetchable: when a non-developer asks for the
+catalog, the agent fetches the catalog through the Galleon catalog,
+records the pin, and applies the same gated update rule from that
+point on. Asked-for is the trigger; the agent never installs the
+catalog on speculation. See [use-cases.md](use-cases.md) for how the
+installs fit each kind of work.
+
 Upgrades are deliberate, never automatic. An agent that silently
 tracks a moving main branch changes its own procedure without a
 gate, and procedure changes are exactly what the approval gates
@@ -140,11 +170,12 @@ whatever scheduler the workspace has:
 
 ```
 Schedule: weekly, one fixed weekday, human's timezone
-Task: For Galleon and Mailbox Runners, compare the upstream
-repository against the pin recorded in the global contract. Read
-releases, changelog, and commits since the pin. If nothing moved,
-stay silent. If something moved, propose the upgrade with a diff
-summary and stop for approval. Install nothing.
+Task: For Galleon, Mailbox Runners, and the ASE catalog when the
+catalog is installed, compare the upstream repository against the
+pin recorded in the global contract. Read releases, changelog, and
+commits since the pin. If nothing moved, stay silent. If something
+moved, propose the upgrade with a diff summary and stop for
+approval. Install nothing.
 ```
 
 The scheduled check proposes; the human still decides. The weekly

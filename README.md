@@ -134,7 +134,11 @@ disciplines is just folders.
 ## How to adopt this process
 
 Start small. The full structure is the end state, not the starting
-point.
+point. First find your kind of work in
+[docs/use-cases.md](docs/use-cases.md): teachers and academics,
+office workers, creatives, business owners, and developers each
+start from different topics, rules, gates, and companion installs.
+Then adopt in this order:
 
 1. Copy `templates/AGENTS.md` to your workspace root. Write your own
    operating rules into the template. Keep the template short.
@@ -179,12 +183,23 @@ for fixed-verb execution. Install each at a pinned version, record
 the pin in the global contract or the master index, and upgrade only
 on approval. The agent checks both repositories weekly for
 improvements and proposes upgrades with a diff summary; the agent
-never upgrades on its own. Pins, the weekly check, and a scheduled
-job example are in
+never upgrades on its own. For developers, fetching the ASE catalog
+through the Galleon catalog is also a default recommendation, pinned
+and gated the same way. For everyone else, the ASE catalog is not a
+default and stays fetchable on request; the agent does not push the
+catalog. Pins, the weekly check, and a scheduled job example are in
 [docs/skills-and-runners.md](docs/skills-and-runners.md).
 
 ## Documents in this repository
 
+- [docs/use-cases.md](docs/use-cases.md): the same process fitted to
+  teachers and academics, office workers, creatives, business
+  owners, and developers: topics, rules, gates, companion installs,
+  and the first week for each.
+- [docs/cleanup-and-sorting.md](docs/cleanup-and-sorting.md):
+  inventory before anything moves, one canonical home, the inbox,
+  archive versus delete, naming, the periodic sweep, and pointer
+  verification after every move.
 - [docs/global-contract.md](docs/global-contract.md): what belongs in
   AGENTS.md, what never belongs there, and how conventions get added.
 - [docs/master-index.md](docs/master-index.md): how the index stays
