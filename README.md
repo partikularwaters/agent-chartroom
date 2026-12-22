@@ -174,17 +174,35 @@ and the rules that keep the interview bounded are in
 
 ## Companion projects, installed pinned
 
-Two companion projects carry this process in working form, and
-installing both in the agent workspace is a strong recommendation:
-[Galleon](https://github.com/partikularwaters/Galleon) for the
-structure, scaffold, audit, and catalog skills, and
+Companion projects carry this process in working form, and
+installing the companions in the agent workspace is a strong
+recommendation: [Galleon](https://github.com/partikularwaters/Galleon)
+for the structure, scaffold, audit, and catalog skills,
 [Mailbox Runners](https://github.com/partikularwaters/mailbox-runners)
-for fixed-verb execution. Install each at a pinned version, record
-the pin in the global contract or the master index, and upgrade only
-on approval. The agent checks both repositories weekly for
-improvements and proposes upgrades with a diff summary; the agent
-never upgrades on its own. For developers, fetching the ASE catalog
-through the Galleon catalog is also a default recommendation, pinned
+for fixed-verb execution, and
+[deep-dive-research](https://github.com/partikularwaters/deep-dive-research)
+for evidence-graded research. The research skill is a default
+recommendation for every use case in
+[docs/use-cases.md](docs/use-cases.md): teachers and academics,
+office workers, creatives, business owners, and developers all
+research questions where claims must trace to sources, and the
+skill bounds the question, inventories the sources, and grades
+every claim A to D with exact locators. Install each companion at
+a pinned version, record the pin in the global contract or the
+master index, and upgrade only on approval. The deep-dive-research
+pin recorded 2026-12-22 is commit
+`911a8ef78937c6eed8d21cd29b461478e6d89d1c`. The agent checks the
+companion repositories weekly for improvements and proposes
+upgrades with a diff summary; the agent never upgrades on its own.
+For teachers and academics only, one specialist addition earns a
+link: [Academic Research Skills (ARS)](https://github.com/Imbad0202/academic-research-skills),
+pinned at version 3.24.1, for research-to-publication work with
+integrity gates. ARS is link-only in this process, never bundled,
+and ARS carries a CC BY-NC 4.0 license, so ARS is for
+noncommercial use only; check the license before any commercial
+use. ARS is not a default for the other use cases. For developers,
+fetching the ASE catalog through the Galleon catalog is also a
+default recommendation, pinned
 and gated the same way. For everyone else, the ASE catalog is not a
 default and stays fetchable on request; the agent does not push the
 catalog. Pins, the weekly check, and a scheduled job example are in

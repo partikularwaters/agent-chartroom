@@ -138,6 +138,41 @@ point on. Asked-for is the trigger; the agent never installs the
 catalog on speculation. See [use-cases.md](use-cases.md) for how the
 installs fit each kind of work.
 
+## Research: deep-dive-research by default, ARS as the academic specialist
+
+Research is the one skill recommendation that applies to every use
+case, because teachers and academics, office workers, creatives,
+business owners, and developers all ask questions where claims must
+trace to sources. The default research skill is
+[deep-dive-research](https://github.com/partikularwaters/deep-dive-research):
+the skill bounds the question before reading, inventories the
+sources across a local corpus, the open web, or both, grades every
+claim A to D with exact locators, keeps disagreements visible, and
+hands off a research set that a fresh session can continue. The
+skill is manual-invocation only, so the agent runs the skill when
+the human calls the skill by name. Install deep-dive-research
+inside the agent workspace beside the companion projects, pinned,
+and record the pin beside the Galleon and Mailbox Runners pins:
+
+| Project | Pin recorded 2026-12-22 | Version stated |
+|---|---|---|
+| deep-dive-research | commit `911a8ef78937c6eed8d21cd29b461478e6d89d1c` | unversioned; MIT license |
+
+One specialist addition belongs to the teachers and academics use
+case only:
+[Academic Research Skills (ARS)](https://github.com/Imbad0202/academic-research-skills),
+a research-to-publication framework with mandatory integrity gates
+for manuscript work, pinned at version 3.24.1. ARS is link-only in
+this process: the human or the agent follows the link and installs
+from upstream at the recorded pin, and nothing from ARS is bundled
+or copied here. Warning: ARS carries a CC BY-NC 4.0 license, so
+ARS is for noncommercial use only. Check the license before any
+commercial use. ARS is not a default for office workers, creatives,
+business owners, or developers; those use cases start with
+deep-dive-research and add a specialist only when the work proves
+the need. When ARS is installed, record the ARS pin beside the
+other pins and apply the same gated update rule.
+
 Upgrades are deliberate, never automatic. An agent that silently
 tracks a moving main branch changes its own procedure without a
 gate, and procedure changes are exactly what the approval gates
@@ -146,9 +181,12 @@ the human approves a new pin.
 
 ## Weekly improvement check
 
-Both projects improve in the open, so the agent can watch for
-improvements on a weekly cadence. Weekly is a recommendation, not a
-rule: the cadence exists so improvements surface while the diff is
+The companion projects improve in the open, so the agent can watch
+for improvements on a weekly cadence. The weekly check covers
+Galleon, Mailbox Runners, and deep-dive-research, plus the ASE
+catalog and ARS when either one is installed. Weekly is a
+recommendation, not a rule: the cadence exists so improvements
+surface while the diff is
 still small enough to review in one sitting.
 
 Once a week, the agent checks each repository for movement since the
@@ -170,10 +208,11 @@ whatever scheduler the workspace has:
 
 ```
 Schedule: weekly, one fixed weekday, human's timezone
-Task: For Galleon, Mailbox Runners, and the ASE catalog when the
-catalog is installed, compare the upstream repository against the
-pin recorded in the global contract. Read releases, changelog, and
-commits since the pin. If nothing moved, stay silent. If something
+Task: For Galleon, Mailbox Runners, deep-dive-research, and the ASE
+catalog and ARS when either one is installed, compare the upstream
+repository against the pin recorded in the global contract. Read
+releases, changelog, and commits since the pin. If nothing moved,
+stay silent. If something
 moved, propose the upgrade with a diff summary and stop for
 approval. Install nothing.
 ```
