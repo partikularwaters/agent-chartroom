@@ -1,5 +1,7 @@
 # Optional module: copy standards
 
+*Layer 4, operate. Suggested order only: enter at your question, stop when the question is answered.*
+
 This module is optional. Adopt the module only if you draft prose
 with the agent: emails, documents, posts, or anything a reader meets
 cold. The module exists because agent-drafted prose fails in

@@ -1,5 +1,7 @@
 # From the author's practice
 
+*Layer 5, reference. Suggested order only: enter at your question, stop when the question is answered.*
+
 The instruction in this repository uses plain names: global contract,
 master index, memory router, compartments. Plain names travel well.
 In the author's own practice, the same architecture carries maritime

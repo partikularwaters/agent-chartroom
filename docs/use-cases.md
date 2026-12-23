@@ -1,5 +1,7 @@
 # Use cases: the same process, fitted to different work
 
+*Layer 1, decide. Suggested order only: enter at your question, stop when the question is answered.*
+
 The separations do not change with the job. How to act lives in the
 global contract, where things are lives in the master index, what is
 always true lives in the thin memory router, substance lives in one

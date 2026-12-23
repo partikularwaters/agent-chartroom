@@ -1,5 +1,7 @@
 # Gates: the human decides
 
+*Layer 2, adopt. Suggested order only: enter at your question, stop when the question is answered.*
+
 Structure keeps records honest. Gates keep actions honest. A gate is
 a point where work stops and the human decides before work continues.
 The agent proposes, prepares, and verifies. The human accepts,

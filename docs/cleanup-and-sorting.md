@@ -1,5 +1,7 @@
 # Cleanup and sorting: folders and files
 
+*Layer 4, operate. Suggested order only: enter at your question, stop when the question is answered.*
+
 Workspaces rot at the edges first. Downloads land in the root.
 Screenshots pile up beside finished work. Two folders hold two copies
 of the same record, and the copies drift. An index describes folders

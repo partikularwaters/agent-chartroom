@@ -1,5 +1,7 @@
 # The global contract: AGENTS.md
 
+*Layer 3, build. Suggested order only: enter at your question, stop when the question is answered.*
+
 AGENTS.md is the operating authority for the workspace. The global
 contract holds how the agent acts. The global contract never holds
 facts about the human's life or projects. When instructions conflict,

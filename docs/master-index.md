@@ -1,5 +1,7 @@
 # The master index: CONTEXT.md
 
+*Layer 3, build. Suggested order only: enter at your question, stop when the question is answered.*
+
 CONTEXT.md at the workspace root is the master index. The master index
 is the entry point to everything stored in the workspace. The master
 index points at areas, and the master index never contains the

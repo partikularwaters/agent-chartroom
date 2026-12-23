@@ -1,5 +1,7 @@
 # Topics, logs, people, and groups
 
+*Layer 3, build. Suggested order only: enter at your question, stop when the question is answered.*
+
 Substance lives in topic files. History lives in daily logs.
 Relationships live in people and groups files. Each kind of record has
 one home, one shape, and one local contract that states the save

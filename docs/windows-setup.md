@@ -1,5 +1,7 @@
 # Windows app setup
 
+*Layer 0, get an agent. Suggested order only: enter at your question, stop when the question is answered.*
+
 This document covers installing the Muse Windows app when the app
 does not appear for your region. The install needs a VPN set to
 the United States and a temporary Windows location change. Both

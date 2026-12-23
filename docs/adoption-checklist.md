@@ -1,5 +1,7 @@
 # Adoption checklist
 
+*Layer 2, adopt. Suggested order only: enter at your question, stop when the question is answered.*
+
 The order below is the order that worked in practice. Each step earns
 the next step. Skipping ahead builds structure for work you have not
 observed yet, and unobserved structure rots first. Before week one,

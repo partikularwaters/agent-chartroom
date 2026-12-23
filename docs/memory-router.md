@@ -1,5 +1,7 @@
 # The memory router: MEMORY.md
 
+*Layer 3, build. Suggested order only: enter at your question, stop when the question is answered.*
+
 MEMORY.md is a thin router. The router carries always-on essentials
 and pointers. Substance lives in exactly one owning file per topic,
 and the router points at the owning files. The router is not a

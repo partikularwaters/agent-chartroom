@@ -1,5 +1,7 @@
 # Skills as thin entry points, and mailbox runners
 
+*Layer 4, operate. Suggested order only: enter at your question, stop when the question is answered.*
+
 Two mechanisms extend the workspace without bloating the contract:
 skills for procedures, and mailbox runners for execution on a machine
 the agent cannot run commands on.

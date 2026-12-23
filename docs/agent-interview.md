@@ -1,5 +1,7 @@
 # Agent-led adoption: point your agent at this repository
 
+*Layer 2, adopt. Suggested order only: enter at your question, stop when the question is answered.*
+
 You do not have to adopt this process by hand. You can point your
 agent at this repository and let the agent run the adoption, with you
 deciding at the gates. The agent reads the documents and the
