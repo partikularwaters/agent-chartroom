@@ -289,6 +289,8 @@ document names its layer at the top.
 
 **Layer 0, get an agent.** Human steps, taken before any agent exists.
 
+- [docs/macos-setup.md](docs/macos-setup.md): How do I install
+  the Muse Mac app and pair my Mac for local file access?
 - [docs/windows-setup.md](docs/windows-setup.md): How do I install
   the Muse Windows app when my region hides the app?
 
