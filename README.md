@@ -28,10 +28,14 @@ Registration requires a USA location. Outside the USA, install
 UrbanVPN or any working VPN, set the location to USA, and keep
 the VPN on throughout registration.
 
-1. Go to https://muse.ai/join and follow the prompts.
-   Registration asks you to connect a Facebook or Instagram
-   profile, or a USA credit card if available, so Meta can
-   confirm your age.
+1. Go to https://muse.ai/join and follow the prompts. The
+   email address for sign-up and the age verification are two
+   different steps. For sign-up, do not use an email address
+   associated with a Facebook or Instagram account; use a
+   different email address. Age verification comes after
+   sign-up, and age verification asks you to connect a Facebook
+   or Instagram profile, or a USA credit card if available, so
+   Meta can confirm your age.
 2. With a working Muse agent, go to Settings, then General, and
    enter a referral code for a free lifetime allowance of
    1 billion tokens. The code belongs to the person who shared
