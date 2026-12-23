@@ -242,6 +242,10 @@ catalog. Pins, the weekly check, and a scheduled job example are in
   own workspace names these pieces, as a worked example, plus the
   public repositories the same practice produces: Mailbox Runners,
   Galleon, and the Adaptive Scope Mapping Protocol.
+- [docs/windows-setup.md](docs/windows-setup.md): installing the
+  Muse Windows app when the Microsoft Store hides the app in your
+  region: UrbanVPN, a temporary Settings region change, install,
+  sign in, pair, then revert both changes.
 
 ## Templates
 
